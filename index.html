@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101114">
+<title>Letreiro Pixel</title><meta name="description" content="Sua frase em luz. Letreiro digital com emojis, cores e velocidade ajustáveis.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><a class="brand" href="./"><span class="brand-icon" aria-hidden="true">▦</span> letreiro<span class="brand-light">pixel</span></a><span class="tag">SEU RECADO EM LUZ</span></header>
+<section class="intro"><p class="eyebrow">POUCAS PALAVRAS. MUITA PRESENÇA.</p><h1>Deixe sua mensagem<br><span>brilhar.</span></h1><p>Escreva, escolha as cores e dê play.</p></section>
+<div class="workspace">
+<section class="preview-panel" aria-label="Prévia do letreiro"><div class="panel-heading"><span><i></i> PRÉVIA AO VIVO</span><span id="previewState">Pronto para brilhar</span></div><div class="screen" id="screen"><canvas id="display" role="img" aria-label="Prévia da mensagem"></canvas><div class="screen-actions" id="screenActions" hidden><button id="pause" aria-label="Pausar letreiro">Pausar</button><button id="close">Voltar à edição</button></div></div><div class="preview-footer"><span>● ● ●</span><p>Uma tela. Infinitas mensagens.</p><button id="expand" aria-label="Abrir letreiro em tela cheia" title="Tela cheia">⛶</button></div></section>
+<section class="editor" aria-label="Personalizar letreiro"><div class="field-title"><label for="message">Sua mensagem</label><span id="count">0/160</span></div><textarea id="message" maxlength="160" rows="2" placeholder="Escreva algo que merece brilhar…">HOJE VAI SER INCRÍVEL ✨</textarea><div class="emoji-row" aria-label="Adicionar emoji"><span>Um toque a mais</span><button type="button" data-emoji="❤️" aria-label="Adicionar coração">❤️</button><button type="button" data-emoji="✨" aria-label="Adicionar brilho">✨</button><button type="button" data-emoji="🔥" aria-label="Adicionar fogo">🔥</button><button type="button" data-emoji="😍" aria-label="Adicionar rosto apaixonado">😍</button><button type="button" data-emoji="🎉" aria-label="Adicionar festa">🎉</button></div>
+<div class="divider"></div><div class="color-row"><div><label for="textColor">Cor das letras</label><div class="swatches" id="swatches"><button data-color="#d9ff43" style="--swatch:#d9ff43" aria-label="Letras lima"></button><button data-color="#ff526d" style="--swatch:#ff526d" aria-label="Letras rosa"></button><button data-color="#63d9ff" style="--swatch:#63d9ff" aria-label="Letras azul"></button><button data-color="#ffffff" style="--swatch:#fff" aria-label="Letras branco"></button><label class="custom-color" title="Outra cor"><input type="color" id="textColor" value="#d9ff43" aria-label="Personalizar cor das letras"><span>+</span></label></div></div><div class="background-picker"><label for="bgColor">Fundo</label><label class="bg-well"><input type="color" id="bgColor" value="#080a08" aria-label="Cor do fundo"><span id="bgHex">#080A08</span></label></div></div>
+<div class="range-field"><label for="speed">Velocidade <output id="speedOut">Média</output></label><input type="range" id="speed" min="25" max="250" value="100"><div class="range-captions"><span>Tranquila</span><span>Acelerada</span></div></div>
+<div class="range-field"><label for="size">Tamanho das letras <output id="sizeOut">Grande</output></label><input type="range" id="size" min="30" max="90" value="65"><div class="range-captions"><span>Menor</span><span>Maior</span></div></div>
+<div class="options"><label for="direction">Direção</label><select id="direction"><option value="left">Da direita para a esquerda</option><option value="right">Da esquerda para a direita</option></select></div><label class="toggle-row"><span>Brilho dos LEDs</span><input id="glow" type="checkbox" checked role="switch"></label>
+<button class="play-button" id="play"><span aria-hidden="true">▶</span> Dar play no letreiro</button><p class="hint">Melhor ainda com o celular na horizontal.</p></section>
+</div><footer>Feito para ser visto.<span>LETRAS, LUZ E PERSONALIDADE.</span></footer>
+</main><script src="app.js"></script></body></html>
