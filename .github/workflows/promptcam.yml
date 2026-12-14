@@ -1,7 +1,7 @@
 name: PromptCam APK
 on:
   push:
-    branches: [promptcam-android]
+    branches: [promptcam-0.2]
   workflow_dispatch:
 jobs:
   build:
@@ -19,8 +19,8 @@ jobs:
         with:
           packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
       - run: gradle assembleDebug
-      - run: cp app/build/outputs/apk/debug/app-debug.apk PromptCam.apk
+      - run: cp app/build/outputs/apk/debug/app-debug.apk PromptCam-0.2-Teste.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: PromptCam-APK
-          path: PromptCam.apk
+          name: PromptCam-0.2-APK
+          path: PromptCam-0.2-Teste.apk
